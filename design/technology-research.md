@@ -35,7 +35,7 @@
 
 ## 证据与仓库定位
 
-本地源仓库 `A:\vibe coding\01_网站维护\01_ALUX\alux.network` 的 `README.md` 声明它是官方 ALUX 网站源码事实来源。主要证据位置：
+本地源仓库 `A:\vibe coding\13_网站维护\01_ALUX\alux.network` 的 `README.md` 声明它是官方 ALUX 网站源码事实来源。主要证据位置：
 
 - `i18n/source/site.en.json`：`home.sections.2.clusters.0`（TVM）、`.1`（OCAP）、`.2`（长交易）、`.4`（BlockGit）、`.5`（EVM/TSAC）；`home.sections.2.combinations.*`（组合关系）；`home.sections.2.core.*` 与 `home.sections.0.*`（GLVM）；`home.sections.9.items.*`（FAQ / agent durable execution / OCAP / replay）。
 - `i18n/source/site.en.json`：`glvm.definition.*`、`glvm.architecture.layers.*`、`glvm.stack.items.*`、`glvm.ocapStory.*`、`glvm.status.*`（明确区分 TVM 与 GLVM、权限边界及路线状态）；`roadmapStatic.*`（路线图英文节点）。

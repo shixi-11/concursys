@@ -2,7 +2,7 @@
 
 目标：科技感、档次、技术深度与实用性并存；原 Logo、独立子页面、Team、五语言和 Agent 执行底座叙事完整保留。
 
-工作区：A:\vibe coding\01_网站维护\06_concursys
+工作区：A:\vibe coding\13_网站维护\06_concursys
 基线：a808f1a4eee3a66eb3324bb5a25c0aed0dbcf0d4
 实施分支：feat/concursys-pages-brand
 
